@@ -8,7 +8,7 @@ await connectDb();
 await ensureAdmin();
 
 const server = createApp().listen(config.port, () => {
-  console.log(`[server] listening on :${config.port}  (public url: ${config.publicUrl})`);
+  console.log(`[server] listening on :${config.port}`);
 });
 
 async function shutdown(signal) {
@@ -17,5 +17,6 @@ async function shutdown(signal) {
   await mongoose.disconnect();
   process.exit(0);
 }
+
 process.on('SIGTERM', () => shutdown('SIGTERM'));
 process.on('SIGINT', () => shutdown('SIGINT'));
