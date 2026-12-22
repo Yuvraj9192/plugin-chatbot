@@ -1,0 +1,7 @@
+{
+  "name": "wp-chatbot-widget",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": { "test": "node test/widget.test.js" },
+  "devDependencies": { "jsdom": "^31.3.0" }
+}
